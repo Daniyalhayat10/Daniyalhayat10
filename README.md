@@ -1,4 +1,4 @@
-[README (2).md](https://github.com/user-attachments/files/36625930/README.2.md)
+[README.md](https://github.com/user-attachments/files/36625930/README.2.md)
 <h1 align="center">Hi, I'm Daniyal</h1>
 
 <p align="center">
