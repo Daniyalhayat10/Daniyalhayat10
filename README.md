@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36625400/README.md)
+[README (2).md](https://github.com/user-attachments/files/36625930/README.2.md)
 <h1 align="center">Hi, I'm Daniyal</h1>
 
 <p align="center">
@@ -48,7 +48,14 @@ Some of these are team builds. Thanks to [@Mahnoor-Zaffar](https://github.com/Ma
 
 ## Earlier work
 
-Before agents I spent a lot of time on ML and hardware: [real-time sign language detection with an LSTM](https://github.com/Daniyalhayat10/Sign-Language-Realtime-Detection-Using-LSTM), a [sign language mobile app](https://github.com/Daniyalhayat10/Sign-language-Mobile-app), an [Arduino traffic signal controller](https://github.com/Daniyalhayat10/Traffic-Signl-Control-Ino) and a [Flutter attendance app](https://github.com/Daniyalhayat10/Attendance-App-Flutter).
+Before agents I spent a lot of time on ML and hardware.
+
+| Project | What it is |
+| --- | --- |
+| [**PSL Detector**](https://github.com/Daniyalhayat10/PSL_Project) | Reads the Pakistan Sign Language alphabet (36 Urdu letter signs) from the phone camera, fully on-device. Flutter app with live hand tracking, Urdu letters in Nastaleeq, a word builder and Urdu text-to-speech, plus the Python side for training and model conversion. |
+| [**Sign language detection**](https://github.com/Daniyalhayat10/Sign-Language-Realtime-Detection-Using-LSTM) | Real-time sign detection from a webcam using an LSTM model. |
+
+Also an [Arduino traffic signal controller](https://github.com/Daniyalhayat10/Traffic-Signal-Control-Arduino), a [sign language mobile app](https://github.com/Daniyalhayat10/Sign-language-Mobile-app) and a [Flutter attendance app](https://github.com/Daniyalhayat10/Attendance-App-Flutter).
 
 ## What I work with
 
